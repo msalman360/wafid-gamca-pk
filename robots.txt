@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /uploads/
+Disallow: /save_booking.php
+Disallow: /thankyou.php
+
+Sitemap: https://wafidgamca.pk/sitemap.xml

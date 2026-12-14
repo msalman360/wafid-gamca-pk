@@ -1,0 +1,289 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #111;
+}
+
+.home-card {
+    border-radius: 18px;
+}
+
+.home-card-logo {
+    height: 56px;
+}
+
+.whatsapp-float {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 60px;
+    height: 60px;
+    background: #25d366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    z-index: 999;
+}
+
+.whatsapp-icon {
+    width: 32px;
+    height: 32px;
+}
+.center-card {
+    border-radius: 32px;
+    background: #f8f8f8;
+    border: 1px solid #e3e3e3;
+}
+
+.center-card-inner {
+    border-radius: 28px;
+}
+
+.city-avatar {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    padding: 6px;
+    background: #f7d8ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.city-avatar img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.center-book-btn {
+    border-radius: 32px;
+    font-weight: 500;
+    padding-block: 10px;
+}
+
+.center-wa-btn {
+    border-radius: 32px;
+    padding-block: 10px;
+    font-size: 14px;
+}
+
+.wa-icon-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    font-size: 18px;
+}
+.top-cta-strip {
+    background: #0f1115;
+}
+
+.hero-section {
+    padding: 70px 0 60px;
+    background: radial-gradient(circle at top left, #1f8b4d 0, #111318 45%, #0b0c10 100%);
+}
+
+.hero-gradient {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 80% 0, rgba(3, 177, 118, 0.45) 0, transparent 55%);
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+.hero-title {
+    font-size: clamp(2rem, 3vw, 2.6rem);
+    font-weight: 700;
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.hero-eyebrow {
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #9dd9b8;
+}
+
+.hero-badges {
+    gap: 16px;
+}
+
+.hero-badge {
+    padding: 10px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(8, 9, 13, 0.7);
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-badge-title {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #9ba3b4;
+}
+
+.hero-badge-value {
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.hero-card {
+    background: #ffffff;
+    color: #111318;
+    border-radius: 20px;
+    padding: 20px 22px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-card-header h3 {
+    font-size: 1.15rem;
+}
+
+.hero-chip {
+    display: inline-block;
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    background: #e7f5ec;
+    color: #198754;
+    margin-bottom: 6px;
+}
+
+.hero-mini-form .form-control,
+.hero-mini-form .form-select {
+    border-radius: 10px;
+}
+
+.partner-strip .partner-logo {
+    height: 40px;
+    object-fit: contain;
+    filter: brightness(1.2);
+}
+
+.partner-label {
+    letter-spacing: 0.14em;
+}
+
+.info-card {
+    background: #111318;
+    border-radius: 26px;
+    padding: 22px 22px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.section-title {
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+.feature-card {
+    background: #111318;
+    border-radius: 22px;
+    padding: 20px 18px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.feature-icon-wrap {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(25, 135, 84, 0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    color: #93ffbf;
+}
+
+.country-card {
+    background: #111318;
+    border-radius: 24px;
+    padding: 18px 18px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    text-align: center;
+}
+
+.country-flag {
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.country-flag img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.step-card {
+    background: #111318;
+    border-radius: 22px;
+    padding: 18px 16px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.step-number {
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    background: #198754;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.whatsapp-float {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #25d366;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+.whatsapp-icon {
+    width: 30px;
+    height: 30px;
+}
+
+@media (max-width: 767.98px) {
+    .hero-section {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    .hero-card {
+        margin-top: 6px;
+    }
+}
+.home-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.home-card .d-flex.flex-wrap {
+    margin-top: auto;
+}
+
